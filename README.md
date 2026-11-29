@@ -62,7 +62,7 @@ Each project has a 3D model I drew in code for [my site](https://liltaya.github.
       <h3><a href="https://github.com/liltaya/virus-exe">Virus.exe</a></h3>
       <b>C++, object-oriented design</b><br>
       <sub>ENSC 251 team of four, Fall 2026</sub><br><br>
-      A two-player strategy card game where each player defends a computer's CPU, memory, network and storage with an ordinary 52-card deck. I proposed the concept and rules, designed the class model, and wrote the Game and GameUI classes.<br><br>
+      A two-player strategy card game where each player defends a computer's CPU, memory, network and storage with an ordinary 52-card deck. I proposed the concept and rules, designed the class model, and wrote the Game and GameUI classes. Playable in the terminal.<br><br>
       <a href="https://github.com/liltaya/virus-exe">Code</a> &nbsp;|&nbsp; <a href="https://liltaya.github.io/#/work/virus">See it in 3D</a>
     </td>
   </tr>
@@ -70,7 +70,7 @@ Each project has a 3D model I drew in code for [my site](https://liltaya.github.
 
 ## The real thing, running
 
-The models are stylised. These are the projects themselves: the software was built, run and tested on 13 November 2026, and the screenshots come from those runs. BuildScope's was retaken on 28 November 2026, after its failure model was fixed.
+The models are stylised. These are the projects themselves: the software was built, run and tested on 13 November 2026, and the screenshots come from those runs. BuildScope's was retaken and Virus.exe's was added on 28 November 2026.
 
 <table>
   <tr>
@@ -79,7 +79,8 @@ The models are stylised. These are the projects themselves: the software was bui
     <a href="https://github.com/liltaya/Flask-service"><img src="assets/flask-traffic.jpg" width="100%" alt="Prometheus graph of the Flask API's requests per second by status code during nine minutes of mixed traffic through Nginx."></a><br><sub>The Flask API under nine minutes of mixed traffic, in Prometheus</sub></td>
   </tr>
   <tr>
-    <td colspan="2"><a href="https://liltaya.github.io/#/work/robot"><img src="assets/stair-robot.gif" width="49%" alt="The stair-climbing robot moving its front leg linkage in the SFU engineering lab."></a><br><sub>The stair-climbing robot in the SFU engineering lab, December 2025</sub></td>
+    <td width="50%" valign="top"><a href="https://liltaya.github.io/#/work/robot"><img src="assets/stair-robot.gif" width="100%" alt="The stair-climbing robot moving its front leg linkage in the SFU engineering lab."></a><br><sub>The stair-climbing robot in the SFU engineering lab, December 2025</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/liltaya/virus-exe"><img src="assets/virus-turn.jpg" width="100%" alt="Virus.exe in the terminal: both players' systems with each part's suit and health, the card just drawn, the hand with what each card would do, and an attack."></a><br><sub>One turn of Virus.exe in the terminal</sub></td>
   </tr>
 </table>
 
