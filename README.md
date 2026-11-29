@@ -23,7 +23,7 @@ Each project has a 3D model I drew in code for [my site](https://liltaya.github.
       <b>Python, FastAPI, SQLAlchemy, SQLite, JavaScript, C++20</b><br>
       <sub>Solo, v0.1.0, November 2026</sub><br><br>
       A local CI runner that keeps every attempt, test result and benchmark sample, then tells you which commit broke the build, which tests are flaky rather than broken, and which stage got slower.<br><br>
-      <code>706 test cases passing</code> <code>24 merged pull requests</code> <code>CI on Ubuntu and macOS</code><br><a href="https://github.com/liltaya/buildscope-ai">Code</a> &nbsp;|&nbsp; <a href="https://liltaya.github.io/#/work/buildscope">See it in 3D</a>
+      <code>706 test cases passing</code> <code>25 merged pull requests</code> <code>CI on Ubuntu and macOS</code><br><a href="https://github.com/liltaya/buildscope-ai">Code</a> &nbsp;|&nbsp; <a href="https://liltaya.github.io/#/work/buildscope">See it in 3D</a>
     </td>
   </tr>
   <tr>
@@ -61,7 +61,7 @@ Each project has a 3D model I drew in code for [my site](https://liltaya.github.
     <td valign="top">
       <h3><a href="https://github.com/liltaya/virus-exe">Virus.exe</a></h3>
       <b>C++, object-oriented design</b><br>
-      <sub>ENSC 251 team of four, in progress</sub><br><br>
+      <sub>ENSC 251 team of four, Fall 2026</sub><br><br>
       A two-player strategy card game where each player defends a computer's CPU, memory, network and storage with an ordinary 52-card deck. I proposed the concept and rules, designed the class model, and wrote the Game and GameUI classes.<br><br>
       <a href="https://github.com/liltaya/virus-exe">Code</a> &nbsp;|&nbsp; <a href="https://liltaya.github.io/#/work/virus">See it in 3D</a>
     </td>
@@ -70,7 +70,7 @@ Each project has a 3D model I drew in code for [my site](https://liltaya.github.
 
 ## The real thing, running
 
-The models are stylised. These are the projects themselves: the software was built, run and tested on 13 November 2026, and the screenshots come from those runs.
+The models are stylised. These are the projects themselves: the software was built, run and tested on 13 November 2026, and the screenshots come from those runs. BuildScope's was retaken on 28 November 2026, after its failure model was fixed.
 
 <table>
   <tr>
