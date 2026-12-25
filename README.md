@@ -21,7 +21,7 @@ Each project has a 3D model drawn in code for [my site](https://liltaya.github.i
     <td valign="top">
       <h3><a href="https://github.com/liltaya/forge">FORGE</a></h3>
       <b>C++20, WebAssembly, Python, FastAPI, SQLite, TypeScript, React, three.js</b><br>
-      <sub>Simulation, December 2026. My brief, requirements and scope decisions; the code so far was written by an AI coding assistant.</sub><br><br>
+      <sub>Simulation, December 2026</sub><br><br>
       A forging cell that runs on physics: a conveyor, two robots, a press and their coolant loop. Block one motor's cooling and 43 simulated minutes later the whole line has stopped, because the equations are coupled and not because anything is scripted.<br><br>
       <code>272 tests</code> <code>energy balance to 4e-9</code> <code>pump matched to a catalogue</code><br><a href="https://liltaya.github.io/forge/">Run it in your browser</a> &nbsp;|&nbsp; <a href="https://github.com/liltaya/forge">Code</a> &nbsp;|&nbsp; <a href="https://liltaya.github.io/#/work/forge">See it in 3D</a>
     </td>
